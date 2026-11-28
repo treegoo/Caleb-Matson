@@ -1,57 +1,78 @@
-# Hi, I’m Caleb Matson 👋
+# Hi, I'm Caleb Matson 👋
 
-I’m a college student interested in building professional skills in customer service, hospitality, organization, and technology.
+I'm a college student pursuing Cyber Security at Pine Technical while building professional skills in customer service, hospitality, organization, and technology.
+
+📍 Pine City, Minnesota  
+🎓 Cyber Security student, expected graduation: 2028  
+💼 Seeking internship, part-time, or entry-level opportunities
 
 ## About Me
 
-- 🎓 Studying Cyber Security at Pine Technical
-- 📍 Based in Pine City, Minnesota
-- 🌱 Currently learning Hardware, coding, AI use, networking, and workstations.
-- 💼 Seeking internship, part-time, or entry-level opportunities
+I am currently learning:
+
+- Hardware support and computer troubleshooting
+- Programming
+- Artificial intelligence
+- Networking
+- Workstation operating systems
+
+I bring a dependable, detail-oriented approach to work and enjoy solving technical problems and helping people.
 
 ## Experience
 
 ### Room Attendant / Cleaner
-**Postcard Cabins** · Kettle River, Minnesota  
-June 2026 – Present
+**Postcard Cabins** · Kettle River, Minnesota · June 2026–Present
 
-- Cleaned and prepared rooms to meet quality and sanitation standards.
-- Managed time efficiently while completing multiple rooms and assigned tasks.
-- Restocked supplies and reported maintenance or safety concerns.
-- Maintained an organized, welcoming environment for guests.
-
-### Guest Communication
-**See above** ·
-
-- Communicated professionally with guests to answer questions and address requests.
-- Helped resolve concerns with patience, respect, and attention to detail.
-- Shared accurate information and escalated issues when needed.
+- Cleaned and prepared guest rooms according to quality and sanitation standards.
+- Efficiently completed multiple rooms while meeting assigned tasks and deadlines.
+- Restocked supplies and reported maintenance and safety concerns.
+- Maintained organized and welcoming spaces for guests.
+- Communicated professionally with guests and responded to questions and requests.
+- Addressed concerns with patience, respect, and attention to detail.
+- Provided accurate information and escalated issues when appropriate.
 - Contributed to a positive guest experience through dependable service.
 
 ## Skills
 
 - Customer service and professional communication
-- Cleaning, organization, and attention to detail
-- Time management and dependability
+- Cleaning and organization
+- Attention to detail
+- Time management
 - Problem-solving
 - Teamwork
-- Teams, Kipsu, Windows and apple/macOS 
+- Windows and macOS
+- Microsoft Teams
+- Kipsu
 
 ## Education
 
 **Pine Technical**  
-Cyber Security · Expected Graduation: 2028
+**Associate Degree in Cyber Security** · Expected graduation: 2028
 
-Relevant coursework: Workstation OS, Intro to programming, Hardware support, network admin,
-Intro To Cyber
+Relevant coursework:
 
-## Projects & Learning
+- Workstation Operating Systems
+- Introduction to Programming
+- Hardware Support
+- Network Administration
+- Introduction to Cybersecurity
 
-- **CS50 course** — I have spent time in a harvard based classes programming certain programs as described in CS50's Course
-- **taking apart and putting back together a computer** — Spent time in a group of three troubleshooting and examining the
-inner working of an old PC
+## Projects and Learning
+
+### CS50
+
+Completed coursework through Harvard's CS50 course, developing foundational programming skills and working on coding exercises and projects.
+
+### PC Disassembly and Troubleshooting Project
+
+Worked in a team of three to:
+
+- Disassemble and reassemble an older desktop computer
+- Examine internal components
+- Identify and troubleshoot hardware issues
+- Reinforce knowledge of computer assembly and workstation hardware
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/caleb-matson-503aa2445/
-- Email: Matsoncaleb8@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/caleb-matson-503aa2445/)
+- [Email](mailto:Matsoncaleb8@gmail.com)
