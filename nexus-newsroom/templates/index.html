@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A live RSS news reader for technology, gaming, Gundam, and Warhammer.">
+  <title>Nexus Newsroom</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <header class="site-header"><div><p class="eyebrow">YOUR DAILY SIGNAL</p><h1>Nexus Newsroom</h1></div><button id="refresh" type="button">Refresh feeds</button></header>
+  <main>
+    <section class="toolbar" aria-label="News filters">
+      <label class="search-label">Search articles <input id="search" type="search" placeholder="Search headlines and summaries"></label>
+      <label>Topic <select id="category"><option value="all">All topics</option><option value="technology">Technology</option><option value="gaming">Gaming</option><option value="gundam">Gundam</option><option value="warhammer">Warhammer</option><option value="saved">Saved</option></select></label>
+      <p id="status" role="status" aria-live="polite">Loading headlines…</p>
+    </section>
+    <section class="events-section" aria-labelledby="events-heading">
+      <div class="events-heading">
+        <div>
+          <p class="eyebrow">MARK YOUR CALENDAR</p>
+          <h2 id="events-heading">Upcoming tech events</h2>
+        </div>
+        <p class="events-note">Major industry events and keynote highlights</p>
+      </div>
+      <div id="events" class="events-grid" aria-live="polite">
+        <p class="empty">Loading upcoming events…</p>
+      </div>
+    </section>
+    <section id="articles" class="article-grid" aria-live="polite"></section>
+  </main>
+  <footer>Headlines come from public RSS feeds. Article links open publisher websites.</footer>
+</body>
+</html>
