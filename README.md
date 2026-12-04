@@ -76,6 +76,8 @@ Worked in a team of three to:
 
 **Flask · JavaScript · SQLite · Docker · Nginx · Ollama**
 
+[View the Nexus Newsroom source code](./nexus-newsroom/)
+
 Built an AI-assisted news dashboard to help me stay up to date with technology and my personal interests, including gaming, Gundam, and Warhammer.
 
 - Aggregates RSS news from curated sources with search and category filtering.
