@@ -1,0 +1,35 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    expose:
+      - "8000"
+    volumes:
+      - newsroom_data:/app/instance
+    environment:
+      FEED_CACHE_SECONDS: "300"
+      OLLAMA_CHAT_URL: "${OLLAMA_CHAT_URL:-http://host.docker.internal:11434/api/chat}"
+      OLLAMA_MODEL: "${OLLAMA_MODEL:-gemma4:e2b}"
+      NEXUS_DB_PATH: /app/instance/nexus.sqlite3
+    networks:
+      - newsroom
+    security_opt:
+      - no-new-privileges:true
+
+  nginx:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - newsroom
+
+networks:
+  newsroom:
+
+volumes:
+  newsroom_data:
