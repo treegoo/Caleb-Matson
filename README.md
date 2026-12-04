@@ -76,7 +76,7 @@ Worked in a team of three to:
 
 **Flask · JavaScript · SQLite · Docker · Nginx · Ollama**
 
-[View the Nexus Newsroom source code](./nexus-newsroom/)
+[View the Nexus Newsroom source code](https://github.com/treegoo/Caleb-Matson/tree/main/nexus-newsroom)
 
 Built an AI-assisted news dashboard to help me stay up to date with technology and my personal interests, including gaming, Gundam, and Warhammer.
 
