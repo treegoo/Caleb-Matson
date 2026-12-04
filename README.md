@@ -72,6 +72,22 @@ Worked in a team of three to:
 - Identify and troubleshoot hardware issues
 - Reinforce knowledge of computer assembly and workstation hardware
 
+### Nexus Newsroom
+
+**Flask · JavaScript · SQLite · Docker · Nginx · Ollama**
+
+Built an AI-assisted news dashboard to help me stay up to date with technology and my personal interests, including gaming, Gundam, and Warhammer.
+
+- Aggregates RSS news from curated sources with search and category filtering.
+- Saves articles in SQLite so saved stories can be accessed across browsers.
+- Includes optional on-demand article summaries generated with a local Ollama model.
+- **Python and Flask:** chosen to build a clear, lightweight backend and practice web routes, APIs, and data handling.
+- **JavaScript:** used to create interactive search, filtering, refresh, and saved-article features in the browser.
+- **SQLite:** chosen as a simple local database for persistent saved stories without needing a separate database server.
+- **Docker and Nginx:** used to create a repeatable development setup and add request limits at the web-server layer.
+- **Ollama:** used for local AI summaries without requiring a cloud API key.
+- AI assistance was used during development while I learned and built the project.
+
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/caleb-matson-503aa2445/)
